@@ -74,15 +74,17 @@
             </span>
             <div class="card-title">
               <h3>YS Files</h3>
-              <p class="tagline">مدير ملفات للأندرويد: تصفّح، ابحث، انسخ وامسح، مع ثيم كروت غامق تقدر تشغّله وتطفيه.</p>
+              <p class="tagline">ملفاتك في مكان واحد.</p>
             </div>
           </div>
           <ul class="meta">
             <li><span class="os-pill">أندرويد</span></li>
             <li>الإصدار 2.3.5</li>
           </ul>
+          <!-- صور حقيقية: حط الملف في assets/shots/ys-<app>-<n>.png (مثال ys-files-1.png)
+               وهيحل مكان الرسمة تلقائيًا. لو الملف مش موجود، الرسمة اللي تحت بتفضل ظاهرة. -->
           <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-files-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">الملفات<span class="sp">الذاكرة الداخلية</span></div>
               <div class="m-body">
                 <div class="m-tiles">
@@ -98,7 +100,7 @@
               <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
               <div class="m-fab">+</div>
             </div>
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-files-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">المساحة<span class="sp">الذاكرة الداخلية</span></div>
               <div class="m-body">
                 <div><span class="m-num">42.6</span> <span class="m-sub">ج.ب من 64</span></div>
@@ -124,7 +126,13 @@
             <span class="dl-meta">378 KB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>عملته عشان الموبايل عندي كان بيقف فجأة من كتر الملفات. بيوريك المساحة رايحة فين، وتنقل وتمسح من مكانك. مفيد لأي حد بيحمّل كتير على تليفونه.</p></div>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>التفعيل بعد اليوم الأول: شاشة التفعيل بتعرض كود جهازك، ابعته على واتساب وهيوصلك الكود.</li>
+            <li>أول مرة هيكتبك صلاحية الوصول للملفات، ومن غيرها مش هيشوف ملفاتك.</li>
+            <li>المسح والنقل بيحصلوا على الموبايل نفسه، مفيش حاجة بتترفع على أي سيرفر.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>مدير ملفات لأندرويد: تصفح وبحث وترتيب، وإنشاء مجلدات، وعرض المساحة المستخدمة، وخزنة للملفات الخاصة. مناسب لمن لديه ملفات كثيرة ويريد الوصول إليها بسرعة.</p></div>
         </article>
 
         <!-- YS Player Android -->
@@ -135,7 +143,7 @@
             </span>
             <div class="card-title">
               <h3>YS Player</h3>
-              <p class="tagline">مشغّل موسيقى وفيديو: مفضلة، آخر ما شغّلت، وإيكولايزر، وكل حاجة من ملفاتك.</p>
+              <p class="tagline">أغانيك وفيديوهاتك على طول.</p>
             </div>
           </div>
           <ul class="meta">
@@ -143,7 +151,7 @@
             <li>الإصدار 1.52</li>
           </ul>
           <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">الموسيقى<span class="sp">1198 أغنية</span></div>
               <div class="m-body">
                 <div class="m-row"><span class="m-sq" style="background:#a855f7"></span><span class="m-lines"><i class="m-l1" style="width:78%"></i><i class="m-l2"></i></span></div>
@@ -156,7 +164,7 @@
               </div>
               <div class="m-nowbar"><span class="m-play"></span><span class="m-lines"><i class="m-l1" style="width:70%"></i><i class="m-l2"></i></span></div>
             </div>
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">بيتشغّل الآن</div>
               <div class="m-body">
                 <div class="m-eq"></div>
@@ -176,7 +184,13 @@
             <span class="dl-meta">2.5 MB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>أنا بسمع أغاني وأنا شغال، فالمشغّل ده اتعمل على مقاسي: ملفاتي زي ما هي، مفضلة، وآخر حاجة شغّلتها على طول. مناسب للي مش بيحب يرفع مكتبته على النت.</p></div>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>التفعيل بعد اليوم الأول: شاشة التفعيل بتعرض كود جهازك، ابعته على واتساب وهيوصلك الكود.</li>
+            <li>بيشغّل من ملفاتك اللي على الجهاز بس، مش بينزّل حاجة من النت.</li>
+            <li>المفضلة وآخر ما شغّلت بيتخزنوا على الموبايل، مش على أي حساب.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>مشغل صوت وفيديو يقرأ من ذاكرة الجهاز: معادل صوت، وثيمات، وقوائم تشغيل، ودعم لصيغ متعددة وللترجمة. مناسب لمن يريد تشغيل مكتبته دون رفعها إلى أي خدمة.</p></div>
         </article>
 
         <!-- YS PDF Android -->
@@ -187,7 +201,7 @@
             </span>
             <div class="card-title">
               <h3>YS PDF</h3>
-              <p class="tagline">قارئ PDF ببحث بيعلّم كل نتيجة على الصفحة، وتنقّل بين النتائج من غير ما تسيب مكانك.</p>
+              <p class="tagline">من أول صفحة لآخر صفحة.</p>
             </div>
           </div>
           <ul class="meta">
@@ -195,7 +209,7 @@
             <li>الإصدار 2.9</li>
           </ul>
           <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">نتائج البحث<span class="sp">3</span></div>
               <div class="m-body">
                 <div class="m-field">فاتورة</div>
@@ -206,7 +220,7 @@
               </div>
               <div class="m-bottombar"><span>السابق</span><b>١ من ٣</b><span>التالي</span></div>
             </div>
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">الفاتورة.pdf<span class="sp" dir="ltr">4 / 12</span></div>
               <div class="m-body">
                 <div class="m-page" style="flex:1">
@@ -223,7 +237,13 @@
             <span class="dl-meta">2.6 MB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>بقرأ مذكرات وكتب على الموبايل، والبحث هو اللي بيفرق. بتكتب الكلمة وبيعلّمها في كل صفحة، وتتنقّل بين النتائج من غير ما تسيب مكانك.</p></div>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>التفعيل بعد اليوم الأول: شاشة التفعيل بتعرض كود جهازك، ابعته على واتساب وهيوصلك الكود.</li>
+            <li>الملف الأصلي مش بيتغيّر خالص، وأي تعديل بيتحفظ في نسخة جنبه.</li>
+            <li>بيحتاج صلاحية القراءة عشان يفتح الملفات من مجلد التنزيلات.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>قارئ PDF عربي أولًا: تظليل النص وتعليمه، وبحث داخل المستند، وتحويل الملفات، مع الحفاظ على الأصل وحفظ نسخة بجانبه. مناسب للمذكرات والكتب والمستندات الطويلة.</p></div>
         </article>
 
         <!-- YS Download Videos -->
@@ -234,7 +254,7 @@
             </span>
             <div class="card-title">
               <h3>YS Download Videos</h3>
-              <p class="tagline">تنزيل فيديوهات من الروابط بجودة تختارها، والملف بيتحفظ في الجهاز على طول.</p>
+              <p class="tagline">شوف اللي عاجبك وقت ما تحب.</p>
             </div>
           </div>
           <ul class="meta">
@@ -242,7 +262,7 @@
             <li>الإصدار 1.6</li>
           </ul>
           <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-video-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">تنزيل فيديو</div>
               <div class="m-body">
                 <div class="m-field">https://…</div>
@@ -254,7 +274,7 @@
               <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
 
             </div>
-            <div class="shot phone">
+            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-video-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="m-bar">التنزيلات<span class="sp">2</span></div>
               <div class="m-body">
                 <div class="m-card"><div class="m-l1" style="width:72%"></div><span class="m-ok">مكتمل · 24 م.ب</span></div>
@@ -272,7 +292,13 @@
             <span class="dl-meta">606 KB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>بحمّل فيديوهات وأنا مسافر والنت بيقطع، فبحمّل الأول وأتفرج بعدين. بتختار الجودة والملف بيتحفظ في الجهاز على طول.</p></div>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>التفعيل بعد اليوم الأول: شاشة التفعيل بتعرض كود جهازك، ابعته على واتساب وهيوصلك الكود.</li>
+            <li>الفيديو بيتحفظ في مجلد التنزيلات على جهازك، مفيش رفع لأي مكان.</li>
+            <li>محتاج صلاحية الكتابة في التخزين عشان يقدر يحفظ الملف.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>تحميل فيديوهات TikTok وFacebook بصيغة MP4 أو صوت MP3، مع اختيار الجودة وسبع ثيمات وتغيير اسم الملف بعد التحميل. مناسب للحفظ والمشاهدة لاحقًا دون إنترنت.</p></div>
         </article>
 
         <!-- YS Player Windows -->
@@ -283,7 +309,7 @@
             </span>
             <div class="card-title">
               <h3>YS Player للويندوز</h3>
-              <p class="tagline">نفس المشغّل على الكمبيوتر: مكتبة الموسيقى والفيديو، مفضلة، وبحث سريع.</p>
+              <p class="tagline">موسيقاك على الديسكتوب.</p>
             </div>
           </div>
           <ul class="meta">
@@ -291,7 +317,7 @@
             <li>الإصدار 1.7</li>
           </ul>
           <div class="shots" aria-label="صور من البرنامج">
-            <div class="shot win">
+            <div class="shot win" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-win-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="win-chrome"><i></i><i></i><i></i><b>YS Player</b></div>
               <div class="win-body">
                 <div class="win-side">
@@ -311,7 +337,7 @@
                 </div>
               </div>
             </div>
-            <div class="shot win">
+            <div class="shot win" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-win-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="win-chrome"><i></i><i></i><i></i><b>YS Player</b></div>
               <div class="win-body">
                 <div class="win-side">
@@ -337,8 +363,13 @@
             <span class="dl-meta">514 KB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>نفس المشغّل بس على الكمبيوتر، للشغل اللي فيه موسيقى وفيديو طول اليوم. ملفاتك على الجهاز ومش محتاج نت.</p></div>
-        <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4"/><path d="M12 17.2v.2"/></svg><span>مش موقّع رقميًا، فممكن ويندوز يطلّع تحذير SmartScreen مرة واحدة: More info ثم Run anyway. ومحتاج .NET Framework 4.8، الموجود افتراضيًا في ويندوز 10 و 11.</span></p>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>فك الضغط في مجلد ثابت على الجهاز، مفيش مثبّت: شغّل ملف التشغيل من نفس المجلد.</li>
+            <li>البرنامج مش موقّع، فوندوز ممكن يحذّر مرة واحدة: More info ثم Run anyway.</li>
+            <li>التفعيل: يوم تجربة كامل، وبعد كده كود الجهاز على واتساب.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>نسخة المشغل للكمبيوتر: تشغيل الصوت والفيديو من الجهاز بالمعادل والثيمات نفسها، ومحمولة تعمل بدون تثبيت. مناسبة للعمل المكتبي الذي يحتاج صوتًا وفيديو طوال اليوم.</p></div>
         </article>
 
         <!-- YS PDF Windows -->
@@ -349,7 +380,7 @@
             </span>
             <div class="card-title">
               <h3>YS PDF للويندوز</h3>
-              <p class="tagline">فتح وتعديل ملفات PDF على الكمبيوتر، مع أدوات دفعية تشتغل على ملفات كتير مرة واحدة.</p>
+              <p class="tagline">مستنداتك على الكمبيوتر.</p>
             </div>
           </div>
           <ul class="meta">
@@ -357,7 +388,7 @@
             <li>الإصدار 1.8.1</li>
           </ul>
           <div class="shots" aria-label="صور من البرنامج">
-            <div class="shot win">
+            <div class="shot win" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-win-1.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="win-chrome"><i></i><i></i><i></i><b>YS PDF · Editor</b></div>
               <div class="win-body">
                 <div class="win-main">
@@ -368,7 +399,7 @@
                 </div>
               </div>
             </div>
-            <div class="shot win">
+            <div class="shot win" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-win-2.png" alt="" loading="lazy" onerror="this.remove()">
               <div class="win-chrome"><i></i><i></i><i></i><b>YS PDF · Editor</b></div>
               <div class="win-body">
                 <div class="win-side">
@@ -391,8 +422,13 @@
             <span class="dl-meta">6.1 MB</span>
           </a>
           <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.8v.2"/></svg><span>يوم كامل تجربة، وبعدها تفعيل بكود على واتساب.</span></p>
-          <div class="say"><b>تعليق</b><p>النسخة دي للشغل المكتبي: تفتح وتعدّل PDF، وتشتغل على ملفات كتير مرة واحدة بدل ما تفتحهم واحد واحد.</p></div>
-        <p class="trial"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4"/><path d="M12 17.2v.2"/></svg><span>مش موقّع رقميًا: فك الضغط وشغّله على طول من غير تثبيت. وملفك الأصلي مش بيتغيّر، لأن كل حفظ بيعمل نسخة جديدة جنب الملف.</span></p>
+          <details class="how"><summary>طريقة التشغيل</summary>
+          <ul>
+            <li>فك الضغط في مجلد ثابت على الجهاز، مفيش مثبّت: شغّل ملف التشغيل من نفس المجلد.</li>
+            <li>مش موقّع، فممكن يظهر تحذير SmartScreen مرة واحدة: More info ثم Run anyway.</li>
+            <li>الملف الأصلي مش بيتغيّر، والتعديل بيتحفظ في نسخة جنبه.</li>
+          </ul></details>
+          <div class="say"><b>نبذة</b><p>قارئ ومحرر PDF لويندوز: فتح وتعديل وتظليل، والعمل على عدة ملفات في الوقت نفسه، في نسخة محمولة بدون تثبيت. الأصل يبقى كما هو.</p></div>
         </article>
 
       </div>
@@ -479,6 +515,87 @@
           card.classList.toggle('is-hidden', want !== 'all' && card.getAttribute('data-os') !== want);
         });
       });
+    });
+  })();
+</script>
+<!-- screenshot lightbox: tapping any .shot opens it full size -->
+<div class="lb" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="صورة من التطبيق">
+  <button class="lb-close" id="lb-close" type="button" aria-label="إغلاق">×</button>
+  <div class="lb-stage" id="lb-stage"></div>
+</div>
+
+<script>
+  (function () {
+    var lb = document.getElementById('lightbox');
+    var stage = document.getElementById('lb-stage');
+    var closeBtn = document.getElementById('lb-close');
+    var lastFocus = null;
+
+    function close() {
+      lb.hidden = true;
+      stage.textContent = '';
+      document.body.style.overflow = '';
+      if (lastFocus) { lastFocus.focus(); lastFocus = null; }
+    }
+
+    function open(shot) {
+      var r = shot.getBoundingClientRect();
+      var real = shot.querySelector('.shot-real');
+      stage.textContent = '';
+      lb.hidden = false;
+      var box = lb.getBoundingClientRect();
+      var availW = box.width - 32;
+      var availH = box.height - 104;
+      if (real && real.complete && real.naturalWidth > 0) {
+        var img = document.createElement('img');
+        img.className = 'lb-img';
+        img.src = real.currentSrc || real.src;
+        img.alt = '';
+        img.style.maxWidth = Math.round(availW) + 'px';
+        img.style.maxHeight = Math.round(availH) + 'px';
+        stage.appendChild(img);
+      } else {
+        var k = Math.min(availW / r.width, availH / r.height);
+        var box = document.createElement('div');
+        box.className = 'lb-box';
+        box.style.width = Math.round(r.width * k) + 'px';
+        box.style.height = Math.round(r.height * k) + 'px';
+        var clone = shot.cloneNode(true);
+        clone.removeAttribute('role');
+        clone.removeAttribute('tabindex');
+        clone.removeAttribute('aria-label');
+        clone.style.position = 'absolute';
+        clone.style.left = '0';
+        clone.style.top = '0';
+        clone.style.margin = '0';
+        clone.style.width = r.width + 'px';
+        clone.style.height = r.height + 'px';
+        clone.style.transformOrigin = 'top left';
+        clone.style.transform = 'scale(' + k + ')';
+        box.appendChild(clone);
+        stage.appendChild(box);
+      }
+      lastFocus = shot;
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.shot'), function (shot) {
+      shot.addEventListener('click', function () { open(shot); });
+      shot.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+          e.preventDefault();
+          open(shot);
+        }
+      });
+    });
+
+    closeBtn.addEventListener('click', close);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target === stage) { close(); }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !lb.hidden) { close(); }
     });
   })();
 </script>
