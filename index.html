@@ -81,43 +81,74 @@
             <li><span class="os-pill">أندرويد</span></li>
             <li>الإصدار 2.3.5</li>
           </ul>
-          <!-- صور حقيقية: حط الملف في assets/shots/ys-<app>-<n>.png (مثال ys-files-1.png)
-               وهيحل مكان الرسمة تلقائيًا. لو الملف مش موجود، الرسمة اللي تحت بتفضل ظاهرة. -->
-          <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-files-1.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">الملفات<span class="sp">الذاكرة الداخلية</span></div>
-              <div class="m-body">
-                <div class="m-tiles">
-                  <div class="m-tile"><span class="m-ic" style="background:#4f8dff"></span><b>تقرير.pdf</b><s>2.4 م.ب</s></div>
-                  <div class="m-tile"><span class="m-ic" style="background:#a855f7"></span><b>حفلة.mp4</b><s>148 م.ب</s></div>
-                  <div class="m-tile"><span class="m-ic" style="background:#34d399"></span><b>أغاني</b><s>مجلد</s></div>
-                  <div class="m-tile"><span class="m-ic" style="background:#fbbf24"></span><b>صور</b><s>مجلد</s></div>
-                </div>
-                <div class="m-row"><span class="m-sq" style="background:#4f8dff"></span><span class="m-lines"><i class="m-l1" style="width:70%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#a855f7"></span><span class="m-lines"><i class="m-l1" style="width:56%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#34d399"></span><span class="m-lines"><i class="m-l1" style="width:62%"></i><i class="m-l2"></i></span></div>
-              </div>
-              <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
-              <div class="m-fab">+</div>
+          <!-- لقطات حقيقية من التطبيق: assets/shots/ys-files-1..3.webp
+               لو الصورة مش موجودة، الرسمة اللي تحتها بتظهر بدالها. -->
+          <div class="gal">
+            <div class="gal-head">
+              <span>لقطات من التطبيق</span>
+              <span class="gal-hint">اضغط على أي صورة للتكبير</span>
             </div>
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-files-2.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">المساحة<span class="sp">الذاكرة الداخلية</span></div>
-              <div class="m-body">
-                <div><span class="m-num">42.6</span> <span class="m-sub">ج.ب من 64</span></div>
-                <div class="segbar">
-                  <i class="seg-1" style="width:24%"></i><i class="seg-2" style="width:14%"></i><i class="seg-3" style="width:10%"></i><i class="seg-4" style="width:7%"></i><i class="seg-5" style="width:9%"></i><i class="seg-6" style="width:3%"></i>
+            <div class="shots gallery" aria-label="لقطات من التطبيق">
+            <figure>
+              <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الشاشة الرئيسية">
+                <img class="shot-real" src="assets/shots/ys-files-1.webp" width="720" height="1458" alt="الشاشة الرئيسية في YS Files: الذاكرة والتصنيفات" loading="lazy" onerror="this.remove()">
+                <div class="m-bar">الرئيسية<span class="sp">الذاكرة الداخلية</span></div>
+                <div class="m-body">
+                  <div><span class="m-num">80.8</span> <span class="m-sub">ج.ب مستخدمة من 223</span></div>
+                  <div class="segbar"><i class="seg-1" style="width:20%"></i><i class="seg-2" style="width:12%"></i><i class="seg-5" style="width:4%"></i></div>
+                  <div class="m-tiles">
+                    <div class="m-tile"><span class="m-ic" style="background:#4f8dff"></span><b>الصور</b><s>4283</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#a855f7"></span><b>الفيديو</b><s>130</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#fb7185"></span><b>الصوت</b><s>1301</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#fbbf24"></span><b>مستندات</b><s>203</s></div>
+                  </div>
                 </div>
-                <div class="legend">
-                  <div><i class="seg-1"></i> صور</div>
-                  <div><i class="seg-2"></i> فيديو</div>
-                  <div><i class="seg-3"></i> صوت</div>
-                  <div><i class="seg-4"></i> مستندات</div>
-                </div>
-                <div class="m-card"><div class="m-row" style="justify-content:space-between"><b style="font-size:5.6px;color:#dbe5f5">صور</b><span class="m-sub">18.4 ج.ب</span></div></div>
-                <div class="m-card"><div class="m-row" style="justify-content:space-between"><b style="font-size:5.6px;color:#dbe5f5">فيديو</b><span class="m-sub">12.2 ج.ب</span></div></div>
+                <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
               </div>
-              <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
-
+              <figcaption><b>الرئيسية</b>الذاكرة والتصنيفات</figcaption>
+            </figure>
+            <figure>
+              <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الملفات">
+                <img class="shot-real" src="assets/shots/ys-files-2.webp" width="720" height="1458" alt="شاشة الملفات في YS Files: البحث والمجلدات" loading="lazy" onerror="this.remove()">
+                <div class="m-bar">الملفات<span class="sp">الذاكرة الداخلية</span></div>
+                <div class="m-body">
+                  <div class="m-tiles">
+                    <div class="m-tile"><span class="m-ic" style="background:#4f8dff"></span><b>تقرير.pdf</b><s>2.4 م.ب</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#a855f7"></span><b>حفلة.mp4</b><s>148 م.ب</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#34d399"></span><b>أغاني</b><s>مجلد</s></div>
+                    <div class="m-tile"><span class="m-ic" style="background:#fbbf24"></span><b>صور</b><s>مجلد</s></div>
+                  </div>
+                  <div class="m-row"><span class="m-sq" style="background:#4f8dff"></span><span class="m-lines"><i class="m-l1" style="width:70%"></i><i class="m-l2"></i></span></div>
+                  <div class="m-row"><span class="m-sq" style="background:#a855f7"></span><span class="m-lines"><i class="m-l1" style="width:56%"></i><i class="m-l2"></i></span></div>
+                  <div class="m-row"><span class="m-sq" style="background:#34d399"></span><span class="m-lines"><i class="m-l1" style="width:62%"></i><i class="m-l2"></i></span></div>
+                </div>
+                <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
+                <div class="m-fab">+</div>
+              </div>
+              <figcaption><b>الملفات</b>مجلدات وبحث فوري</figcaption>
+            </figure>
+            <figure>
+              <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة المساحة">
+                <img class="shot-real" src="assets/shots/ys-files-3.webp" width="720" height="1458" alt="شاشة المساحة في YS Files: توزيع الملفات حسب النوع" loading="lazy" onerror="this.remove()">
+                <div class="m-bar">المساحة<span class="sp">الذاكرة الداخلية</span></div>
+                <div class="m-body">
+                  <div><span class="m-num">42.6</span> <span class="m-sub">ج.ب من 64</span></div>
+                  <div class="segbar">
+                    <i class="seg-1" style="width:24%"></i><i class="seg-2" style="width:14%"></i><i class="seg-3" style="width:10%"></i><i class="seg-4" style="width:7%"></i><i class="seg-5" style="width:9%"></i><i class="seg-6" style="width:3%"></i>
+                  </div>
+                  <div class="legend">
+                    <div><i class="seg-1"></i> صور</div>
+                    <div><i class="seg-2"></i> فيديو</div>
+                    <div><i class="seg-3"></i> صوت</div>
+                    <div><i class="seg-4"></i> مستندات</div>
+                  </div>
+                  <div class="m-card"><div class="m-row" style="justify-content:space-between"><b style="font-size:5.6px;color:#dbe5f5">صور</b><span class="m-sub">18.4 ج.ب</span></div></div>
+                  <div class="m-card"><div class="m-row" style="justify-content:space-between"><b style="font-size:5.6px;color:#dbe5f5">فيديو</b><span class="m-sub">12.2 ج.ب</span></div></div>
+                </div>
+                <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
+              </div>
+              <figcaption><b>المساحة</b>توزيع حسب النوع</figcaption>
+            </figure>
             </div>
           </div>
           <a class="btn btn-download" href="downloads/ys-files-2.3.5.apk" download>
@@ -150,35 +181,27 @@
             <li><span class="os-pill">أندرويد</span></li>
             <li>الإصدار 1.52</li>
           </ul>
-          <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-1.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">الموسيقى<span class="sp">1198 أغنية</span></div>
-              <div class="m-body">
-                <div class="m-row"><span class="m-sq" style="background:#a855f7"></span><span class="m-lines"><i class="m-l1" style="width:78%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#38bdf8"></span><span class="m-lines"><i class="m-l1" style="width:64%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#fb7185"></span><span class="m-lines"><i class="m-l1" style="width:82%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#34d399"></span><span class="m-lines"><i class="m-l1" style="width:58%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#fbbf24"></span><span class="m-lines"><i class="m-l1" style="width:74%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#818cf8"></span><span class="m-lines"><i class="m-l1" style="width:66%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#f472b6"></span><span class="m-lines"><i class="m-l1" style="width:50%"></i><i class="m-l2"></i></span></div>
-              </div>
-              <div class="m-nowbar"><span class="m-play"></span><span class="m-lines"><i class="m-l1" style="width:70%"></i><i class="m-l2"></i></span></div>
+                    <div class="gal">
+            <div class="gal-head">
+              <span>لقطات من التطبيق</span>
+              <span class="gal-hint">اضغط على أي صورة للتكبير</span>
             </div>
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-player-2.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">بيتشغّل الآن</div>
-              <div class="m-body">
-                <div class="m-eq"></div>
-                <div class="m-lines" style="align-items:center"><i class="m-l1" style="width:60%"></i><i class="m-l2" style="width:40%"></i></div>
-                <div class="m-progress"><i></i></div>
-                <div class="m-ctrls"><span></span><span class="big"></span><span></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#a855f7"></span><span class="m-lines"><i class="m-l1" style="width:62%"></i><i class="m-l2"></i></span></div>
-                <div class="m-row"><span class="m-sq" style="background:#38bdf8"></span><span class="m-lines"><i class="m-l1" style="width:52%"></i><i class="m-l2"></i></span></div>
-              </div>
-              <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
-
+            <div class="shots gallery" style="--gal-ar: 720 / 1290" aria-label="لقطات من التطبيق">
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الشاشة الرئيسية">
+                  <img class="shot-real" src="assets/shots/ys-player-1.webp" width="720" height="1290" alt="الشاشة الرئيسية في YS Player: المكتبات والمشغل" loading="lazy" onerror="this.remove()">
+                </div>
+                <figcaption><b>الرئيسية</b>المكتبات والمشغل</figcaption>
+              </figure>
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الوسائط">
+                  <img class="shot-real" src="assets/shots/ys-player-2.webp" width="720" height="1290" alt="شاشة الوسائط أولادين في YS Player" loading="lazy" onerror="this.remove()">
+                </div>
+                <figcaption><b>الوسائط</b>روابطك المضافة</figcaption>
+              </figure>
             </div>
           </div>
-          <a class="btn btn-download" href="downloads/ys-player-1.52.apk" download>
+<a class="btn btn-download" href="downloads/ys-player-1.52.apk" download>
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>
             <span>تحميل APK</span>
             <span class="dl-meta">2.5 MB</span>
@@ -208,30 +231,21 @@
             <li><span class="os-pill">أندرويد</span></li>
             <li>الإصدار 2.9</li>
           </ul>
-          <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-1.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">نتائج البحث<span class="sp">3</span></div>
-              <div class="m-body">
-                <div class="m-field">فاتورة</div>
-                <div class="m-card"><b style="font-size:6px;color:#dbe5f5">صفحة 4</b><span style="font-size:5.4px;color:#9aabc6">… قيمة <span class="m-hl">الفاتورة</span> شاملة الضريبة …</span></div>
-                <div class="m-card"><b style="font-size:6px;color:#dbe5f5">صفحة 7</b><span style="font-size:5.4px;color:#9aabc6">… تم إصدار <span class="m-hl">الفاتورة</span> بتاريخ …</span></div>
-                <div class="m-card"><b style="font-size:6px;color:#dbe5f5">صفحة 9</b><span style="font-size:5.4px;color:#9aabc6">… مراجعة <span class="m-hl">الفاتورة</span> قبل الإرسال …</span></div>
-                <div class="m-card"><b style="font-size:6px;color:#dbe5f5">صفحة 12</b><span style="font-size:5.4px;color:#9aabc6">… نسخة من <span class="m-hl">الفاتورة</span> للملف …</span></div>
-              </div>
-              <div class="m-bottombar"><span>السابق</span><b>١ من ٣</b><span>التالي</span></div>
+                    <div class="gal">
+            <div class="gal-head">
+              <span>لقطات من التطبيق</span>
+              <span class="gal-hint">اضغط على أي صورة للتكبير</span>
             </div>
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-pdf-2.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">الفاتورة.pdf<span class="sp" dir="ltr">4 / 12</span></div>
-              <div class="m-body">
-                <div class="m-page" style="flex:1">
-                  <i style="width:70%"></i><i class="w90"></i><i></i><i class="w70"></i>
-                  <i class="w90" style="background:#fbbf24;opacity:.55"></i>
-                  <i></i><i class="w70"></i><i class="w90"></i><i></i><i class="w70"></i><i class="w90"></i><i style="width:40%"></i><i class="w90"></i><i></i><i class="w70"></i>
+            <div class="shots gallery one" style="--gal-ar: 720 / 1470" aria-label="لقطات من التطبيق">
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة كل الملفات">
+                  <img class="shot-real" src="assets/shots/ys-pdf-1.webp" width="720" height="1470" alt="شاشة كل الملفات في YS PDF" loading="lazy" onerror="this.remove()">
                 </div>
-              </div>
+                <figcaption><b>كل الملفات</b>قائمة ملفاتك</figcaption>
+              </figure>
             </div>
           </div>
-          <a class="btn btn-download" href="downloads/ys-pdf-2.9.apk" download>
+<a class="btn btn-download" href="downloads/ys-pdf-2.9.apk" download>
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>
             <span>تحميل APK</span>
             <span class="dl-meta">2.6 MB</span>
@@ -261,32 +275,33 @@
             <li><span class="os-pill">أندرويد</span></li>
             <li>الإصدار 1.6</li>
           </ul>
-          <div class="shots" aria-label="صور من التطبيق">
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-video-1.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">تنزيل فيديو</div>
-              <div class="m-body">
-                <div class="m-field">https://…</div>
-                <div class="m-btn">تحميل</div>
-                <div class="m-chips"><span class="m-chip on">1080p</span><span class="m-chip">720p</span><span class="m-chip">صوت</span></div>
-                <div class="m-card"><div class="m-row"><span class="m-sq" style="background:#38bdf8"></span><span class="m-lines"><i class="m-l1" style="width:64%"></i><i class="m-l2"></i></span></div></div>
-                <div class="m-card"><div class="m-row"><span class="m-sq" style="background:#fb7185"></span><span class="m-lines"><i class="m-l1" style="width:48%"></i><i class="m-l2"></i></span></div></div>
-              </div>
-              <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
-
+                    <div class="gal">
+            <div class="gal-head">
+              <span>لقطات من التطبيق</span>
+              <span class="gal-hint">اضغط على أي صورة للتكبير</span>
             </div>
-            <div class="shot phone" role="button" tabindex="0" aria-label="تكبير الصورة"><img class="shot-real" src="assets/shots/ys-video-2.png" alt="" loading="lazy" onerror="this.remove()">
-              <div class="m-bar">التنزيلات<span class="sp">2</span></div>
-              <div class="m-body">
-                <div class="m-card"><div class="m-l1" style="width:72%"></div><span class="m-ok">مكتمل · 24 م.ب</span></div>
-                <div class="m-card"><div class="m-l1" style="width:56%"></div><div class="m-prog"><i style="width:64%"></i></div></div>
-                <div class="m-card"><div class="m-l1" style="width:66%"></div><span class="m-ok">مكتمل · 9 م.ب</span></div>
-                <div class="m-card"><div class="m-l1" style="width:44%"></div><div class="m-prog"><i style="width:22%"></i></div></div>
-              </div>
-              <div class="m-tabs"><span class="on"></span><span></span><span></span><span></span></div>
-
+            <div class="shots gallery" style="--gal-ar: 720 / 1510" aria-label="لقطات من التطبيق">
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الشاشة الرئيسية">
+                  <img class="shot-real" src="assets/shots/ys-dl-1.webp" width="720" height="1510" alt="الشاشة الرئيسية في تطبيق تحميل الفيديوهات" loading="lazy" onerror="this.remove()">
+                </div>
+                <figcaption><b>الرئيسية</b>الصق الرابط وحمّل</figcaption>
+              </figure>
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة كل التحميلات">
+                  <img class="shot-real" src="assets/shots/ys-dl-2.webp" width="720" height="1510" alt="شاشة كل التحميلات في تطبيق تحميل الفيديوهات" loading="lazy" onerror="this.remove()">
+                </div>
+                <figcaption><b>كل التحميلات</b>سجل ما حمّلته</figcaption>
+              </figure>
+              <figure>
+                <div class="shot phone" role="button" tabindex="0" aria-label="تكبير صورة الإعدادات">
+                  <img class="shot-real" src="assets/shots/ys-dl-3.webp" width="720" height="1510" alt="شاشة الإعدادات في تطبيق تحميل الفيديوهات" loading="lazy" onerror="this.remove()">
+                </div>
+                <figcaption><b>الإعدادات</b>أماكن الحفظ</figcaption>
+              </figure>
             </div>
           </div>
-          <a class="btn btn-download" href="downloads/ys-download-videos-1.6.apk" download>
+<a class="btn btn-download" href="downloads/ys-download-videos-1.6.apk" download>
             <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>
             <span>تحميل APK</span>
             <span class="dl-meta">606 KB</span>
