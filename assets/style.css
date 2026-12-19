@@ -646,6 +646,30 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 /* ---------- footer ---------- */
 
+.qr-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 366px;
+  margin: 0 auto 26px;
+  padding: 12px 14px;
+  text-align: start;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .045);
+}
+.qr-img {
+  flex: 0 0 auto;
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  background: #fff;
+}
+.qr-text b { display: block; font-size: 14px; font-weight: 800; color: #e6edfa; }
+.qr-text p { margin-top: 3px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+
+
 .site-foot {
   margin-top: 46px;
   border-top: 1px solid var(--line);
